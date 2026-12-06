@@ -35,6 +35,9 @@ expect Performance: capture 1 started
 expect Performance: export
 reject Performance: export partial
 console-at ready cow Tamriel 1 15
+# AI off at the arrival (tai), so no creature walks into the picture on one side of a comparison only (FoliageAA's
+# film of 2026-12-06 17:57 had a spriggan walk in).
+console-at ready tai
 console-at placed player.setpos y 66400
 console-at placed fw 38EEE
 console-at film CloseAllMenus

@@ -42,10 +42,18 @@ Made for the release (not in Git; under `artifacts/nexus/`):
 | What | File | State |
 | --- | --- | --- |
 | Before and after, the far shore of Lake Rumare | `docs/before-after.png` (2026-11-06) | exists |
-| Film: the same look without and with WaterAA, side by side, a crop of the far water enlarged | `artifacts/nexus/lake-rumare.mp4` | to make |
+| Film: the same look without and with WaterAA, side by side, a crop of the far water (0.30 x 0.30 of the right eye), 21 s: ten still, then a slow turn | OBNG `artifacts/release/plugins/WaterAA/video/wateraa-lake-rumare.mp4` (1920 x 1080, 60 fps, 15 MB; a 1280 x 720 preview beside it) | made 2026-12-06 |
 | The frame time without and with (its cost) | in the description | to measure |
 
 The flicker shows only in motion, so the film is the main proof; a still shows the streaks.
+
+The film's runs (OBNG `tools/hand-scripts`-style scenario `tools/hand-scripts/wateraa-release-film.txt`, Linux, the
+Windows mod list, OBVR and OBNG as played, 2x antialiasing, the stand-in headset at 4036 x 3376 and 90 Hz, WaterAA's
+INI swapped for `Enable=0` on the left): `wateraa-release-film/20261206-170128` (without) and `-170452` (with). The
+film's own picture changes from frame to frame over the 7.5 s with the head still (OBNG `tools/release/flicker.py`,
+grey levels a pixel): far water 0.47 without, 0.28 with (-40 %); near water 0.51 and 0.45; the land 0.025 and 0.022
+(the encode's floor). The film keeps the difference the description's numbers describe; those (3.5 to 1.4) were taken
+on full eye pictures in 2026-11 and are not the same scale.
 
 ## Changelog
 

@@ -1,0 +1,55 @@
+[size=5][b]WaterAA[/b][/size]
+
+Calm reflections on distant water for the original Oblivion (2006), on a normal screen and in VR.
+
+Look across a lake and the reflection of the far shore breaks up into thin streaks that flicker, even when you stand still. In a headset it is hard to miss. WaterAA calms the far water. The water around you stays as it was.
+
+[size=4][b]What it does[/b][/size]
+The game lets reflections wobble with the waves, and the further away the water is, the bigger it lets the wobble get. Far off, the waves are smaller than a pixel, but the wobble is still many pixels wide, so the reflection jumps around from frame to frame.
+
+WaterAA lets the wobble grow as before up to a distance you choose (about three metres by default) and holds it there. Beyond that it fades the way the waves do. Nothing else about the water changes.
+
+[size=4][b]Measured[/b][/size]
+How much the water flickers from one frame to the next, standing still on the north shore of Lake Rumare:
+[list]
+[*][b]Far water:[/b] 3.5 without WaterAA, 1.4 with it. With reflections switched off completely it is 0.7.
+[*][b]Middle distance:[/b] 2.6 without, 2.1 with.
+[/list]
+(The average change of a pixel between frames, in grey levels from 0 to 255.)
+
+[COST: the frame time with and without, measured for the release]
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*]Oblivion 1.2.0.416 (the Steam Game of the Year build is the one tested)
+[*][url=https://www.nexusmods.com/oblivion/mods/37952]xOBSE[/url] 22.10 or newer
+[/list]
+
+[size=4][b]Installing[/b][/size]
+Install it with your mod manager, or copy WaterAA.dll and WaterAA.ini into [b]Data/OBSE/Plugins[/b].
+
+[size=4][b]Uninstalling[/b][/size]
+Delete WaterAA.dll and WaterAA.ini. Nothing on disk and nothing in your saves is changed.
+
+[size=4][b]Settings[/b][/size]
+In WaterAA.ini, read when the game starts:
+[list]
+[*][b]Enable[/b]: 1 on, 0 off.
+[*][b]CalmFrom[/b]: from how far away the wobble stops growing, in game units (about 70 to a metre). 200 is the default. 100 is calmer still, almost a mirror in the distance. 600 is only a little calmer than the game. Allowed: 50 to 4999.
+[/list]
+WaterAA.log in the game folder says what the plugin did.
+
+[size=4][b]Works with[/b][/size]
+[list]
+[*][url=https://www.nexusmods.com/oblivion/mods/56559]OBVR[/url], FoliageAA and Oblivion Frame Fixes: tested together.
+[*]Water mods that change textures or settings: not tested yet, but they do not touch what WaterAA changes.
+[*]Mods that replace the game's water shaders (Oblivion Reloaded and its forks): WaterAA finds nothing it knows there and leaves that water alone.
+[/list]
+
+[size=4][b]Found a bug?[/b][/size]
+Send WaterAA.log from the game folder with a short note on what you saw: the Bugs tab here, or [url=https://github.com/Naragorn/WaterAA/issues]GitHub issues[/url].
+
+[size=4][b]Source[/b][/size]
+Free and open source (GPL-3.0): [url=https://github.com/Naragorn/WaterAA]github.com/Naragorn/WaterAA[/url]. The README there has the full measurement and how the fix was found.
+
+Like it? Buy me a coffee on [url=https://ko-fi.com/somadb]Ko-fi[/url] (somadb is another project of mine; the link goes to me).

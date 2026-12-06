@@ -47,7 +47,7 @@ Made for the release (not in Git; under `artifacts/nexus/`):
 
 The flicker shows only in motion, so the film is the main proof; a still shows the streaks.
 
-The film's runs (OBNG `tools/hand-scripts`-style scenario `tools/hand-scripts/wateraa-release-film.txt`, Linux, the
+The film's runs (this repository's `tools/hand-scripts/wateraa-release-film.txt`, run with OBNG's `tools/measure-fight.sh`, Linux, the
 Windows mod list, OBVR and OBNG as played, 2x antialiasing, the stand-in headset at 4036 x 3376 and 90 Hz, WaterAA's
 INI swapped for `Enable=0` on the left): `wateraa-release-film/20261206-170128` (without) and `-170452` (with). The
 film's own picture changes from frame to frame over the 7.5 s with the head still (OBNG `tools/release/flicker.py`,

@@ -43,7 +43,8 @@ Made for the release (not in Git; under `artifacts/nexus/`):
 | --- | --- | --- |
 | Before and after, the far shore of Lake Rumare | `docs/before-after.png` (2026-11-06) | exists |
 | Film: the same look without and with WaterAA, side by side, a crop of the far water (0.30 x 0.30 of the right eye), 21 s: ten still, then a slow turn | OBNG `artifacts/release/plugins/WaterAA/video/wateraa-lake-rumare.mp4` (1920 x 1080, 60 fps, 15 MB; a 1280 x 720 preview beside it) | made 2026-12-06 |
-| The frame time without and with (its cost) | in the description | to measure |
+| Film on a flat screen: the same spot, the whole 2560 x 1440 window, capped at 60 fps for the recording | OBNG `artifacts/release/plugins/WaterAA/video/wateraa-lake-rumare-flat.mp4` | being filmed again 2026-12-06 (uncapped, the recorder took the GPU) |
+| The cost, VR and flat: charts (GPU busy, fps, frame time) | OBNG `artifacts/release/plugins/WaterAA/charts/cost.png`, `cost-flat.png` | made 2026-12-06; numbers in the description |
 
 The flicker shows only in motion, so the film is the main proof; a still shows the streaks.
 
@@ -55,13 +56,29 @@ grey levels a pixel): far water 0.47 without, 0.28 with (-40 %); near water 0.51
 (the encode's floor). The film keeps the difference the description's numbers describe; those (3.5 to 1.4) were taken
 on full eye pictures in 2026-11 and are not the same scale.
 
+The cost (2026-12-06, OBNG `tools/release/plugin-charts.py` over `artifacts/release/plugins/runs.txt`, the scenario's
+mark film to mark end, 19 s, without and with in turn, each twice; AI off, the head turned by the clock):
+
+| | without | with |
+| --- | --- | --- |
+| VR, 2x, frames a second | 89.8 | 89.9 |
+| VR, the GPU busy | 38 % | 38 % |
+| VR, beats missed | 0.17 % | 0.09 % |
+| Flat 2560 x 1440 uncapped, frames a second | 246 | 242 |
+| Flat, the slowest 1 % of frames | 143 fps | 118 fps |
+| Flat, the frame time's 99th percentile | 6.1 ms | 7.1 ms |
+
+Flat: OBVR loaded but drawing nothing, MangoHud's frame log; the GPU about 39 % busy either way, so the flat game is
+held by the CPU there. The 1 % low's drop is in both rounds (143.1 / 143.8 against 111.1 / 124.7) - measured, its
+cause not looked into.
+
 ## Changelog
 
 - 1.0: first release.
 
 ## Publishing checklist
 
-- [ ] The film and the cost measured (above).
+- [x] The film and the cost measured (above), 2026-12-06; the flat film is being made again.
 - [ ] `tools/build-linux.sh` (or the MSVC build), then `tools/package-release.sh 1.0`; the DLL in the archive is the
       one in both games (26be620e since 2026-12-02).
 - [ ] Nadi's go for publishing.

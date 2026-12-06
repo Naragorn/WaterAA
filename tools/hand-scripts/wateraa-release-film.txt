@@ -1,0 +1,33 @@
+# The release film of WaterAA: the far water of Lake Rumare from its rocky north shore (the place of OBVR's
+# water-far-flicker-*.txt, where WaterAA's flicker numbers of 2026-11-06 were taken), the head still for ten seconds,
+# then turning slowly for ten. Run twice with the same everything, WaterAA on and off ([Main] Enable in WaterAA.ini),
+# filmed from the mark film (OBNG's tools/measure-fight.sh RECORD=, the harness's --record); the two films side by
+# side with OBNG's tools/release/make-video.py. Save OBVRHarnessMOO, the Windows mod list, OBVR and OBNG as played.
+#   SCENARIO=../WaterAA/tools/hand-scripts/wateraa-release-film.txt SAVE=OBVRHarnessMOO HZ=90 RECORD=22 \
+#     PLUGIN_FILES="WaterAA.ini=<an INI with Enable=0>" tools/measure-fight.sh <name>      (from ../OBNG)
+
+ini Hands Enabled=1
+console-at ready cow Tamriel 1 15
+console-at placed player.setpos y 66400
+console-at placed fw 38EEE
+console-at film CloseAllMenus
+
+expect HandScript: finished
+reject HandScript: WARNING
+
+wait 12
+mark ready
+wait 20
+mark placed
+wait 6
+head pitch -8
+head yaw 120
+wait 3
+mark film
+wait 10
+head spin 0.05
+mark turn
+wait 10
+head spin 0
+wait 1
+mark end

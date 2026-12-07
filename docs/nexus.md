@@ -43,7 +43,7 @@ Made for the release (not in Git; under `artifacts/nexus/`):
 | --- | --- | --- |
 | Before and after, the far shore of Lake Rumare | `docs/before-after.png` (2026-11-06) | exists |
 | Film: the same look without and with WaterAA, side by side, a crop of the far water (0.30 x 0.30 of the right eye), 21 s: ten still, then a slow turn | OBNG `artifacts/release/plugins/WaterAA/video/wateraa-lake-rumare.mp4` (1920 x 1080, 60 fps, 15 MB; a 1280 x 720 preview beside it) | made 2026-12-06 |
-| Film on a flat screen: the same spot, the whole 2560 x 1440 window, capped at 60 fps for the recording | OBNG `artifacts/release/plugins/WaterAA/video/wateraa-lake-rumare-flat.mp4` | being filmed again 2026-12-06 (uncapped, the recorder took the GPU) |
+| Film on a flat screen: the same spot, the whole 2560 x 1440 window held at 60 fps for the recording, 21 s | OBNG `artifacts/release/plugins/WaterAA/video/wateraa-lake-rumare-flat.mp4` (a preview beside it) | made 2026-12-07 (runs `wateraa-release-film-flat/20261207-095046` without, `20261206-205320` with) |
 | The cost, VR and flat: charts (GPU busy, fps, frame time) | OBNG `artifacts/release/plugins/WaterAA/charts/cost.png`, `cost-flat.png` | made 2026-12-06; numbers in the description |
 
 The flicker shows only in motion, so the film is the main proof; a still shows the streaks.
